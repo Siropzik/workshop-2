@@ -1,6 +1,6 @@
 {
   "name": "workshop-2",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Simple TypeScript utility library for lab work",
   "type": "module",
   "main": "dist/index.cjs",
